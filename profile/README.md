@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jssOSDG/.github/refs/heads/main/assets/jssosdg-logo-1024-transparent.png" alt="jssOSDG Logo" width="180" />
+  <img src="https://raw.githubusercontent.com/jssOSDG/.github/refs/heads/main/assets/jssosdg-logo-1024-transparent.png" alt="jssOSDG Logo" width="256" />
 </p>
 
 ## About
